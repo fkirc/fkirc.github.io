@@ -36,3 +36,4 @@ Shorter takes, posted as they came up:
 - [The Quantum Risk Premium](linkedin-postings/quantum-threat-risk-premium.md) — why ethical long-term action may already pay off today
 - [Risk-Based AI Coding](linkedin-postings/risk-based-ai-coding.md) — what works in financial regulations also works for AI-generated code
 - [Regulated AI-Adoption](linkedin-postings/regulated-ai-adoption.md) — why it requires both executive power and cybersecurity
+- [Offensive vs. Defensive AI Players](linkedin-postings/offensive-and-defensive-ai-players.md) — why AI requires end-to-end accountability on both sides
