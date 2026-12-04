@@ -22,7 +22,7 @@ If the same class of error happens again and again, then the right solution is n
 Code reviews may feed this loop: each recurring finding is a candidate for a new guardrail.
 While code reviews are genuinely valuable to assess risk, code reviews should not be abused as a replacement for dysfunctional automated safeguards or for asserting hierarchical authority and vanity rules disguised as "technical prudence".
 
-Interestingly, AI code review can borrow from the approach already used for financial crime regulations. I wrote a separate article about this: "Risk based AI Coding" (link in comment below).
+Interestingly, AI code review can borrow from the approach already used for financial crime regulations. I wrote a separate article about this: "Risk-Based AI Coding": [https://fkirc.github.io/linkedin-postings/risk-based-ai-coding.html](https://fkirc.github.io/linkedin-postings/risk-based-ai-coding.html)
 Once code reviews focus on objective risk, "agile sprints" may be next to fall:
 Instead of maintaining "sprints" to artificially stretch work into two-week slices according to Parkinson's Law, work can get done at the clock speed of risk-decisions.
 
