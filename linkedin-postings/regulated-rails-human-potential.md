@@ -2,7 +2,7 @@ Years of working on financial platforms have taught me the value of "regulated r
 Make it rational to unlock human potential, and irrational to steal.
 
 Imagine a highly talented motorcycle mechanic growing up in a "rough barrio" in Caracas, Venezuela: a state with predatory institutions and corrupt crony capitalists disguised as "socialists".
-The mechanic might work in an "unofficial" workshop, collecting cash for repairs and living in constant fear of street gangs robbing him.
+The mechanic might work in an "unofficial" workshop, collecting cash for repairs and living in constant fear of street gangs extorting or robbing him.
 Even if his cash makes it into a fiat bank account, the biggest predator may be the state itself, devaluing and resetting the system with sky-high inflation fueled by uncontrolled deficits.
 Crypto rails may help to bypass such broken sovereign fiat systems.
 
