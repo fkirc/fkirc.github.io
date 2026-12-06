@@ -20,7 +20,7 @@ A similar tradeoff between offensive and defensive goals should be adopted for e
 A strong defensive rule is one that can be defensively enforced by an agent or by deterministic guardrails.
 If the same class of error happens again and again, then the right solution is not "blaming the engineer who prompted the agent", but instead strengthening verifications to permanently remove said class of error.
 Code reviews may feed this loop: each recurring finding is a candidate for a new guardrail.
-While code reviews are genuinely valuable to assess risk, code reviews should not be abused as a replacement for dysfunctional automated safeguards or for asserting hierarchical authority and vanity rules disguised as "technical prudence".
+While code reviews are genuinely valuable to assess risk, code reviews should not be abused as a replacement for dysfunctional automated safeguards or for asserting hierarchical authority and non-automated rules disguised as "technical prudence".
 
 Interestingly, AI code review can borrow from the approach already used for financial crime regulations. I wrote a separate article about this: "Risk-Based AI Coding": [https://fkirc.github.io/linkedin-postings/risk-based-ai-coding.html](https://fkirc.github.io/linkedin-postings/risk-based-ai-coding.html)
 Once code reviews focus on objective risk, "agile sprints" may be next to fall:
