@@ -37,3 +37,4 @@ Shorter takes, posted as they came up:
 - [Risk-Based AI Coding](linkedin-postings/risk-based-ai-coding.md) — what works in financial regulations also works for AI-generated code
 - [Regulated AI-Adoption](linkedin-postings/regulated-ai-adoption.md) — why it requires both executive power and cybersecurity
 - [Offensive vs. Defensive AI Players](linkedin-postings/offensive-and-defensive-ai-players.md) — why AI requires end-to-end accountability on both sides
+- [Regulated Rails and Human Potential](linkedin-postings/regulated-rails-human-potential.md) — make it rational to unlock human potential, and irrational to steal
