@@ -12,7 +12,7 @@ While many teams still work in two-week sprints, some already run "dark factorie
 Personally, I am not yet convinced of "dark factories" and I rather prefer a concept of "gray factories", but the overall trend is clear to me:
 The future belongs not to sprint point estimations, but to risk decisions and compounding rule sets.
 
-Bybit Article: https://tech.bybit.com/posts/ai-governance-system.html 
-Risk-based AI coding: https://fkirc.github.io/linkedin-postings/risk-based-ai-coding.html
-Regulated AI adoption: https://fkirc.github.io/linkedin-postings/regulated-ai-adoption.html
-Triple Loop Condition: https://fkirc.github.io/triple-loop-condition.html
+- Bybit Article: [https://tech.bybit.com/posts/ai-governance-system.html](https://tech.bybit.com/posts/ai-governance-system.html)
+- Risk-based AI coding: [https://fkirc.github.io/linkedin-postings/risk-based-ai-coding.html](https://fkirc.github.io/linkedin-postings/risk-based-ai-coding.html)
+- Regulated AI adoption: [https://fkirc.github.io/linkedin-postings/regulated-ai-adoption.html](https://fkirc.github.io/linkedin-postings/regulated-ai-adoption.html)
+- Triple Loop Condition: [https://fkirc.github.io/triple-loop-condition.html](https://fkirc.github.io/triple-loop-condition.html)
