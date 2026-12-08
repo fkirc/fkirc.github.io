@@ -41,3 +41,4 @@ Shorter takes, posted as they came up:
 - [Regulated AI-Adoption](linkedin-postings/regulated-ai-adoption.md) — why it requires both executive power and cybersecurity
 - [Offensive vs. Defensive AI Players](linkedin-postings/offensive-and-defensive-ai-players.md) — why AI requires end-to-end accountability on both sides
 - [Regulated Rails and Human Potential](linkedin-postings/regulated-rails-human-potential.md) — make it rational to unlock human potential, and irrational to steal
+- [Disruption Faster Than Expected](linkedin-postings/disruption-faster-than-expected.md) — from sprint estimations to risk decisions and compounding rule sets
