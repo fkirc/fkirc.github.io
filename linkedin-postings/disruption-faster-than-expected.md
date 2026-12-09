@@ -3,10 +3,12 @@ Recently, I introduced "risk-based AI coding", inspired by anti-financial-crime 
 Back then, people were still sceptical.
 Many teams relied on isolated (mocked) unit tests to drive their agentic loops.
 Now we see "gray factories" that drive execution end to end, with quality improving month by month.
+
 Two interesting examples stood out to me: Bybit and SQUER.
 Bybit recently published "Building a Production App from Scratch with AI Agents: Architecture and the Self-Evolving Governance System".
 They built a risk-aware Governance System with a Self-Evolution Loop. Their skills are not one-shot instructions, but end-to-end workflows with gate assertions and deterministic scripts.
-An important point is their "rule of three": to avoid premature rules, a single pitfall only becomes a formal rule once it occurs at least 3 times.
+An important point is their "rule of three": to avoid premature rules, a single pitfall only becomes a formal rule once it occurs at least 3 times. Here, a "pitfall" means an easily reversible hiccup, whereas irreversible errors are typically addressed by blast-radius isolation and risk reviews.
+
 Similarly, SQUER found credible evidence that a 10x AI can work, just not the way most teams and orgs build it today.
 While many teams still work in two-week sprints, some already run "dark factories".
 Personally, I am not yet convinced of "dark factories" and I rather prefer a concept of "gray factories", but the overall trend is clear to me:
