@@ -11,7 +11,7 @@ Instead, a strong core DevOps / platform engineering team needs to have both an 
 Amazon's "one-way door / two-way door" framework may be a rough guideline for which decision should be done by an agent, and which decision needs human review.
 Speed and quality go hand in hand: Typically, high quality will be reached with fast quality-iterations, while still maintaining stringent risk control.
 To support fast iterations with low risk, I expect that many line managers will evolve into a hybrid position of managing people but also setting guidelines for agents.
-Meanwhile, higher-level directors may focus on measurable metrics and risk budgets, instead of being limited to pushing AI-initiatives for "visibility".
+Meanwhile, senior leaders may shift from pushing AI initiatives for "visibility" to steering by outcome metrics and risk budgets.
 
 In contrast, both offensive and defensive metrics may drop if iteration speed is slowed to a crawl by a vague narrative of "stability".
 One example of a slowdown is a "capacity-broker": accountable for neither offensive nor defensive metrics, but holding a stranglehold over resources.
