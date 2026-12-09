@@ -53,3 +53,5 @@ The following is a series of articles and case studies to validate the "Triple L
 - Special case: [Backends at Inference Speed: About the statefulness of blast radiuses](backend-at-inference-speed.md)
 - Bailout: [Agentic Review Meltdown: Fallback to Fiduciary Trust](agentic-review-meltdown.md) — when agentic verification is lagging behind
 - Outlook: [Convert Speed into Quality: The AI Acceleration Pedal](convert-speed-into-quality.md) — spending the gained speed on quality instead of on more output
+- Risk-based: [Risk-Based AI Coding: What works in financial regulations also works for AI-generated code](linkedin-postings/risk-based-ai-coding.md)
+- Regulated: [Regulated AI-Adoption: Why it requires both executive power and cybersecurity](linkedin-postings/regulated-ai-adoption.md)
