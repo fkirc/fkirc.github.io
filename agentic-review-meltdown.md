@@ -10,7 +10,7 @@ However, even if all conditions hold, how can we trust the framework guardrailin
 ### Establishing a Chain of Trust
 
 Agents can verify other agents, establishing a chain of trust from short verification summaries to more complex verifications.
-In fact, I believe agentic verifications are still heavily underused in engineering.
+In fact, I believe agentic verifications are still underused in engineering.
 Also, formal methods and mathematically verifiable results might become more widespread in the agentic era.
 Nevertheless, at some point the trust chain should anchor somewhere outside the agents themselves — often in a human engineer.
 
