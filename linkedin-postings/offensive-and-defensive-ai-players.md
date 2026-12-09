@@ -4,9 +4,9 @@ The offensive side delivers products and drives growth. The defensive side uses 
 But this split only works with proper accountability:
 The offensive side should genuinely respect compliance, not treat it as a rubber stamp.
 The defensive side should build self-service rails for agents, with human checkpoints where regulations or elevated risks require them.
-Instead of shifting tickets, the goal should be to bake strong security and compliance into reusable rails.
+Instead of shifting tickets, the goal should be to bake strong security and compliance into reusable rails, which may lead to a "gray factory": mostly automated, with humans at critical checkpoints.
 I no longer believe that those rails can be built as a side project.
-Instead, a strong core DevOps / platform engineering team needs to have both an "agentic gray factory vision" and the teeth to enforce regulatory compliance at the infrastructure level.
+Instead, a strong core DevOps / platform engineering team needs to have both a "gray factory" vision and the teeth to enforce regulatory compliance at the infrastructure level.
 
 Amazon's "one-way door / two-way door" framework may be a rough guideline for which decision should be done by an agent, and which decision needs human review.
 Speed and quality go hand in hand: Typically, high quality will be reached with fast quality-iterations, while still maintaining stringent risk control.
