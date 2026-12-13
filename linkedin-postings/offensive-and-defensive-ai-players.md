@@ -7,8 +7,9 @@ The defensive side should build self-service rails for agents, with human checkp
 I no longer believe these rails can be built as a side project.
 Instead, a strong core DevOps / platform engineering team needs the teeth to enforce regulatory compliance at the infrastructure level.
 
-Amazon's "one-way door / two-way door" framework can roughly guide which decisions an agent may make, and which decisions need human review.
-Speed and quality go hand in hand: high quality often comes from fast iterations under stringent risk control.
+Which decisions need a human checkpoint?
+Amazon's "one-way door / two-way door" framework offers a rough guide: agents can take many two-way-door decisions on their own.
+This is not a trade-off between speed and quality: high quality often comes from fast iterations under stringent risk control.
 To support fast, low-risk iterations, I expect many line managers to evolve into a hybrid role: managing people, but also setting guidelines for agents.
 Meanwhile, senior leaders may shift from pushing AI initiatives for "visibility" to steering by outcome metrics and risk budgets.
 
