@@ -22,3 +22,4 @@ Personally, I abandoned frontend-development to focus on my roots in Computer Sc
 - Bybit D2C: [https://tech.bybit.com/posts/figma-to-code.html](https://tech.bybit.com/posts/figma-to-code.html)
 - Self-Evolving Governance System: [https://fkirc.github.io/linkedin-postings/disruption-faster-than-expected.html](https://fkirc.github.io/linkedin-postings/disruption-faster-than-expected.html)
 - Blast radius analysis: [https://fkirc.github.io/blast-radius.html](https://fkirc.github.io/blast-radius.html)
+- Risk-based AI coding: [https://fkirc.github.io/linkedin-postings/risk-based-ai-coding.html](https://fkirc.github.io/linkedin-postings/risk-based-ai-coding.html)
