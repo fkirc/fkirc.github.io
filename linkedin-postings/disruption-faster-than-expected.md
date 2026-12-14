@@ -1,5 +1,5 @@
 The disruption is faster than I expected, even in regulated industries.
-Recently, I introduced "risk-based AI coding", inspired by anti-financial-crime regulations and built on the "Triple Loop Condition" I proposed six months ago (links in comments).
+Recently, I introduced "risk-based AI coding", inspired by anti-financial-crime regulations and built on the "Triple Loop Condition" I proposed six months ago (links below).
 Back then, people were still sceptical.
 Many teams relied on isolated (mocked) unit tests to drive their agentic loops.
 Now we see "gray factories" that drive execution end to end, with quality improving month by month.
