@@ -17,7 +17,7 @@ If you are a product-engineer close to your business-line, it empowers you and a
 If you are a sprint-planner who used to spread frontend-rollouts over multiple weeks, your role may need to change.
 If you are a junior-developer looking for a job in this area, the outlook is unfortunately not good either.
 I do not say this lightly: for years I worked as a product-engineer with React.js, and briefly with Angular.js.
-Personally, I already abandoned frontend-development to focus on my roots in Computer Science and Web3.
+Personally, I abandoned frontend-development to focus on my roots in Computer Science and Web3.
 
 Comments:
 Bybit D2C: https://tech.bybit.com/posts/figma-to-code.html
