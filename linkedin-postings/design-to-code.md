@@ -1,6 +1,6 @@
 Design to code (D2C): not for quickly prompted prototypes, but for user-facing production-apps with the highest design fidelity.
 Another uncomfortable prediction is coming true.
-Six months ago, I predicted that traditional frontend code-review will collapse, based on my blast radius analysis from the "Triple Loop Condition" (links below).
+Six months ago, I predicted that traditional frontend code-review will be replaced with a risk-based approach, based on my blast radius analysis from the "Triple Loop Condition" (links below).
 Back then, people were sceptical: D2C-pipelines were feared to introduce "inconsistent code" and to burn too many tokens.
 That argument was already weak, and now it is crumbling entirely.
 New D2C-approaches explicitly optimize for high "first-pass fidelity", to reduce the token-expensive screenshot loops.
