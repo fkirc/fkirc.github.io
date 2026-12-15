@@ -37,3 +37,4 @@ Shorter takes, posted as they came up:
 - [Regulated Rails and Human Potential](linkedin-postings/regulated-rails-human-potential.md) — make it rational to unlock human potential, and irrational to steal
 - [Disruption Faster Than Expected](linkedin-postings/disruption-faster-than-expected.md) — from sprint estimations to risk decisions and compounding rule sets
 - [Design to Code](linkedin-postings/design-to-code.md) — production-grade frontends at first-pass fidelity
+- [The Digital Euro Is Not Cash](linkedin-postings/digital-euro-is-not-cash.md) — why MiCA-crypto is a real escape-hatch, and the digital euro a payment rail
