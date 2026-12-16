@@ -4,8 +4,6 @@ The offensive side delivers products and drives growth. The defensive side uses 
 But this split only works with proper accountability:
 The offensive side should genuinely respect compliance, not treat it as a rubber stamp.
 The defensive side should build self-service rails for agents, with human checkpoints where regulations or elevated risks require them.
-I no longer believe these rails can be built as a side project.
-Instead, a strong core DevOps / platform engineering team needs the teeth to enforce regulatory compliance at the infrastructure level.
 
 Which decisions need a human checkpoint?
 Amazon's "one-way door / two-way door" framework offers a rough guide: agents can take many two-way-door decisions on their own.
@@ -27,9 +25,6 @@ Interestingly, AI code review can borrow from the risk-based approach of financi
 Once code reviews focus on objective risk, "agile sprints" may be next to fall:
 Instead of stretching work into two-week sprints according to Parkinson's Law, work can get done at the clock speed of risk-decisions.
 
-The notion of "technical debt" also needs redefining.
+Finally, the notion of "technical debt" also needs redefining.
 If an internal sub-module has a "code smell", a risk-judgement should decide whether an agent can refactor it on the spot.
 If code smells are not prompted away out of vague fear, then the real "technical debt" is not the smell itself, but the lack of (generated) tests and a detailed risk policy that would let agents remove it safely.
-
-Finally, AI makes it cheaper to put "Inverse Conway's Law" into motion:
-Shape reporting lines around direct business outcomes and (programmatically) enforced compliance, not around vague "shared synergies" and functional empires.
