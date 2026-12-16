@@ -17,7 +17,7 @@ The MiCA-ruleset and supplementary AML-laws are strong enough to prevent rampant
 In contrast, while the digital euro is "cash-like", it is too centrally controlled to act as an escape-hatch from sovereign payment-rails.
 
 That being said, I do see positive potential in an open API-ecosystem built on top of the digital euro.
-Thanks to privacy-preserving technologies from TACEO, it may provide better privacy than many alternative payment rails.
+Thanks to privacy-preserving technologies from TACEO, the digital euro may provide better privacy than many alternative payment rails.
 In practice, this can only work in collaboration with the private sector, because a central bank cannot act as an ecosystem-developer.
 Is the digital euro competition for the crypto industry?
 Yes, it may be, but a positive type of competition.
