@@ -1,7 +1,7 @@
 Single Player AI vs. Multi Player AI: Twilight Factories or AI as Teammate.
 Can you scale AI-benefits in your organization, or are you entrenched in pre-existing processes and ticket-shifting?
 
-Recently, I got inspired by a presentation by SQUARE about Ethan Mollick's "Organizational AI Gap".
+Recently, I got inspired by a presentation by SQUER about Ethan Mollick's "Organizational AI Gap".
 Many companies have a few people who have quietly become more efficient with AI.
 But all too often, the company-wide gains remain low, with neither faster delivery nor stronger quality-guardrails.
 Ethan Mollick observed that this is not due to a lack of AI-capability, but because agents are often used as a "single-player technology".
