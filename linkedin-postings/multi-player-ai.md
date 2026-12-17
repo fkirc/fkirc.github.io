@@ -20,7 +20,7 @@ An intake-filter and an execution-pipeline.
 In the intake-filter, ByDevs enforces high quality-criteria for product requirements documents (PRDs). A PRD should only be approved once "substantive open questions" are addressed.
 Once approved, the execution pipeline uses agentic verifications optimized for the task at hand.
 
-For frontend-UI-development, Bybit achieved a Design to code (D2C) pipeline that generates pixel-accurate pages with a good "first-pass fidelity", to reduce the need for token-expensive screenshot-loops (link below).
+For frontend-UI-tasks, Bybit achieved a Design to code (D2C) pipeline that generates pixel-accurate pages with a good "first-pass fidelity", to reduce the need for token-expensive screenshot-loops (link below).
 Interestingly, the ByDevs execution-pipeline supports both local agents and cloud-execution, giving developers flexibility.
 Personally, I prefer cloud-execution for its stronger security-isolation and collaboration-options, as I detailed in the OpenHands cloud agents workshop that I co-hosted three months ago.
 
