@@ -30,6 +30,6 @@ The filtering-question shifts from "Does this request have political priority to
 I recommend reading specky.space from Fathy Shalaby about such acceptance-criteria.
 Instead of pushing for raw "velocity", specky.space treats new features as scientific experiments, applying scientific rigor in the intake-filter of a Twilight Factory.
 
-Ethan Mollick: https://www.oneusefulthing.org/p/the-organizational-ai-gap
-ByDevs: https://tech.bybit.com/posts/bydevs.html
-Design to code (D2C): https://fkirc.github.io/linkedin-postings/design-to-code.html
+- Ethan Mollick: [https://www.oneusefulthing.org/p/the-organizational-ai-gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap)
+- ByDevs: [https://tech.bybit.com/posts/bydevs.html](https://tech.bybit.com/posts/bydevs.html)
+- Design to code (D2C): [https://fkirc.github.io/linkedin-postings/design-to-code.html](https://fkirc.github.io/linkedin-postings/design-to-code.html)
