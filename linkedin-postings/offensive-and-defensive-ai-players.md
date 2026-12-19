@@ -9,10 +9,9 @@ Which decisions need a human checkpoint?
 Amazon's "one-way door / two-way door" framework offers a rough guide: agents can take many two-way-door decisions on their own.
 This is not a trade-off between speed and quality: high quality typically comes from fast iterations under stringent risk control.
 To support fast, low-risk iterations, I expect many line managers to evolve into a hybrid role: managing people, but also setting guidelines for agents.
-Meanwhile, senior leaders may shift from pushing AI initiatives for "visibility" to steering by outcome metrics and risk budgets.
+Meanwhile, senior leaders may shift from pushing isolated AI initiatives to steering by outcome metrics and risk budgets.
 
 In contrast, both offensive and defensive metrics may drop if iteration-speed slows down.
-One example of a slowdown is a "capacity-broker": accountable for neither offensive nor defensive metrics, but holding a stranglehold over resources.
 An AI-native company should therefore build vertical ownership with clear accountability and remove latency.
 Important: "Removing latency" does not mean flattening management to a skeleton, because overworked managers add latency too. Instead, the aim is to cut "lateral latency" caused by people with unaligned incentives.
 
