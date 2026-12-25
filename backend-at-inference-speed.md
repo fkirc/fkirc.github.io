@@ -28,8 +28,13 @@ The blast radius is therefore not a property of an endpoint alone, but of the en
 ### Risks That Statelessness Does Not Remove
 
 To reduce performance risks, techniques like database read-replicas might be used, as well as re-using a set of cross-module functions that is deemed "safe" to call from a carved out module.
-However, even if we have a perfectly stateless functionality that can be carved out, the risk of data breaches still needs to be kept strictly under control.
-Data breaches are one of the most destructive asymmetric blast radiuses that exist, and not only because of the GDPR: unlike a regular error, a leaked record cannot be repaired by any remediation project.
+However, even if we have a perfectly stateless functionality that can be carved out, the risk of data breaches remains.
+Data breaches are one of the most destructive asymmetric blast radiuses that exist: unlike a regular error, a leaked record cannot be repaired by any remediation project.
+
+### Downshifting Access Control
+
+To guard against data breaches, downshifting access control is a promising solution: Enforcing access control inside application-code is inherently fragile — a single missed check may expose sensitive data. Hence, a more resilient approach is to push access control down into infrastructure-layers, propagating end-user identity tokens instead of privileged service-credentials.
+With such a downshifting, a stateless backend module may move closer towards the spectrum of "disposable code" at inference speed.
 
 ### Idempotency as a Middle Ground
 
@@ -42,8 +47,8 @@ Other properties work in a similar direction: state that can be rebuilt from a s
 ### How to Carve Out Backend Modules
 
 I strongly emphasize: "carving out backend modules" does NOT mean spinning up a new microservice.
-By default, a carve-out should happen within the same service, unless there is a strong reason for why it really needs to be a separate service.
-Why? Because spinning up a new microservice can come with a whole bunch of new problems like eventual consistency, race conditions and latency.
+By default, a carve-out should happen within the same service.
+Why? Because spinning up a new microservice can come with new problems like race conditions and latency.
 Typically, a new microservice is only justified if it really has independent data ownership and a strong separation of business objectives, or if it needs an isolation boundary that a module inside the same service cannot provide, such as independent deploy and rollback.
 Otherwise it might end up being the worst of the two worlds: A "distributed monolith".
 
