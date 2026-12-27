@@ -70,7 +70,7 @@ So, any piece of external code may need extensive architecture reviews that cann
 ### Hyper-Fragile Side Effects
 
 If a system is a fragile house of cards, where every change in one module might arbitrarily trigger regressions in other modules, then ask yourself:
-Are those side effects a necessary complexity of the task at hand, or is the software just a fragile spaghetti mess of garbage?
+Are those side effects a necessary complexity of the task at hand, or is the software just a fragile mess?
 If the latter is the case, then we should not blame AI for being "not good enough".
 Instead, the code would need to be modularized into a non-rotten state, before any work at inference speed can be started in a safe way.
 
