@@ -11,7 +11,7 @@ With "blast radius", I include both short-term risks (e.g. immediate system fail
 I define "blast radius" as the fallout from an error that slipped past the verification loop from C2 unchecked, or a risk that might not (yet) be possible to risk-score within a verification loop at all — for example, long-term organizational risks.
 I further distinguish two kinds of blast radius: symmetric and asymmetric.
 
-A **symmetric** blast radius is low-effort to fix: a tweak to the verification loop (e.g. a hint added to the agent's context, or a new code-check), or sometimes just a one-off prompt that rectifies the specific error without changing anything about the agentic setup.
+A **symmetric** blast radius is low-effort to fix: a tweak to the verification loop (e.g. a hint added to the agent's context, or a new deterministic check), or sometimes just a one-off prompt that rectifies the specific error without changing anything about the agentic setup.
 
 An **asymmetric** blast radius is one where the damage is so destructive that repairing it takes vastly more effort than the effort that was spent to execute the initial task.
 Asymmetric blast radius deserves special attention: it's exactly the case where a gap in verification produces damage wildly out of proportion to the fix that would have prevented it.
