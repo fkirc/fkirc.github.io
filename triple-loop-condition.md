@@ -12,7 +12,7 @@ In engineering, "inference speed" is using AI not only to assist with tasks, but
 
 At every large-scale organization, there will be resistance against AI at inference speed.
 And in many cases, that resistance is well-justified.
-For example, cowboy-style shipping at inference speed might lead to excessive maintenance problems or technical debt — or, even worse, a meltdown in IT-security or regulatory compliance.
+For example, cowboy-style shipping at inference speed might lead to maintenance problems or technical debt — or, even worse, a meltdown in IT-security or regulatory compliance.
 But other than well-justified resistance, I also heard many vague arguments of "AI being too weak" for certain tasks.
 
 ### How to Smell Weak Arguments
