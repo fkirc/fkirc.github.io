@@ -22,7 +22,7 @@ For example, Peter Steinberger did not create OpenClaw as a whole piece at infer
 ### The Underspecification Trap
 
 A common trap I have seen is accusing AI agents of making errors because the task wasn't specified enough.
-Instead of accusing AI agents of being "stupid" or "weak" when they fail a task, ask yourself:
+Instead of accusing AI agents of being "weak" when they fail a task, ask yourself:
 Was the specification missing critical context or maybe just a shallow idea?
 
 ### The Hidden Knowledge Traps
